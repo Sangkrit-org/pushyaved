@@ -43,6 +43,12 @@ jaanch.py                 हर व्यञ्जन की स्वचाल
 
 हर pull request पर `jaanch.py` अपने आप चलता है। अपने कम्प्यूटर पर भी चला सकते हैं: `python3 jaanch.py`।
 
+## एआई शिक्षा प्रणाली ॐ · Part of Om
+
+यह भण्डार एआई शिक्षा प्रणाली "ॐ सांकृतम्" का भाग है। ग्यारह पुस्तकों की पूरी श्रृंखला का केन्द्र एआई शिक्षक ॐ है : [Sangkrit-org/om](https://github.com/Sangkrit-org/om)। पुष्यवेद का संचालक सूत्र है : **दोनों समय ताजा भोजन**।
+
+This repository is part of the AI education system "Om Sangkritam"; the hub of the whole eleven-book series is the AI teacher Om: [Sangkrit-org/om](https://github.com/Sangkrit-org/om).
+
 ## लाइसेंस · License
 
 व्यञ्जनों के पाठ और चित्र **CC BY 4.0** में हैं (`LICENSE`), और `jaanch.py` MIT में (`LICENSES/MIT.txt`)। पुस्तक का पाठ इस रिपॉज़िटरी में नहीं है, और उसके सर्वाधिकार सुरक्षित हैं। · Recipes and photos are CC BY 4.0; the check script is MIT; the book text is not included.
